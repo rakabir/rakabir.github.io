@@ -1,0 +1,3 @@
+trait	pgs_id	in_file	unmapped	sex_chr_or_mt	alt_contig	indel_or_nonACGT	strand_ambiguous	not_in_callset	allele_mismatch	matched	match_rate	placebo_window_kb	pool_size
+edu	PGS002538	1136	0	0	0	289	128	63	0	656	0.5775	500	9339448
+height	PGS002551	27070	23	0	1	6149	3251	4491	44	13111	0.4843	500	5144347
